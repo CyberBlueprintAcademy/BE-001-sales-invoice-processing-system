@@ -1,7 +1,7 @@
 # Sales and Invoice Processing System
 
 **Project BE-001 | Independent Python Development Project**  
-**Developer:** EmmyGrate  
+**Developer:** Cyber Blueprint Academy  
 **Completed:** 18 December 2026  
 **Project type:** Command-line business logic prototype
 
